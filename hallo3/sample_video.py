@@ -31,6 +31,32 @@ from sgm.utils.image_processor import ImageProcessor
 from icecream import ic
 from torchvision.utils import save_image
 
+
+class ImageCaptioner:
+    """从参考图像自动生成文本描述，使用 BLIP-2 模型。"""
+
+    def __init__(self, model_path, device="cuda"):
+        from transformers import Blip2Processor, Blip2ForConditionalGeneration
+        print(f"[INFO] Loading image captioning model from {model_path}")
+        self.processor = Blip2Processor.from_pretrained(model_path)
+        self.model = Blip2ForConditionalGeneration.from_pretrained(
+            model_path, torch_dtype=torch.float16
+        ).to(device)
+        self.model.eval()
+        self.device = device
+
+    @torch.no_grad()
+    def generate(self, image_path):
+        """输入图片路径，返回 caption 字符串。"""
+        raw_image = Image.open(image_path).convert("RGB")
+        inputs = self.processor(images=raw_image, return_tensors="pt").to(
+            self.device, torch.float16
+        )
+        ids = self.model.generate(**inputs, max_new_tokens=50)
+        caption = self.processor.decode(ids[0], skip_special_tokens=True).strip()
+        print(f"[INFO] Auto caption: {caption}")
+        return caption
+
 def read_from_cli():
     cnt = 0
     try:
@@ -252,6 +278,13 @@ def sampling_main(args, model_cls):
     
     image_processor = ImageProcessor(args.face_analysis_model_path)
 
+    # 图像描述模型：设置了路径则启用自动 caption，输入文件可省略文本列
+    caption_model_path = getattr(args, "caption_model_path", None)
+    if caption_model_path:
+        image_captioner = ImageCaptioner(caption_model_path, device="cuda")
+    else:
+        image_captioner = None
+
     sample_func = model.sample
     T, H, W, C, F = args.sampling_num_frames, image_size[0], image_size[1], args.latent_channels, 8
     L = (T-1)*4 + 1
@@ -267,12 +300,27 @@ def sampling_main(args, model_cls):
     with torch.no_grad():
         for text, cnt in tqdm(data_iter):
             assert args.image2video
-            
+
             input_list = text.split("@@")
-            assert len(input_list)==3
-            text, image_path, audio_path = input_list[0], input_list[1], input_list[2]
+            if len(input_list) == 3:
+                # 原始格式: caption@@image_path@@audio_path
+                text, image_path, audio_path = input_list[0], input_list[1], input_list[2]
+            elif len(input_list) == 2:
+                # 简化格式: image_path@@audio_path (caption 自动生成)
+                image_path, audio_path = input_list[0], input_list[1]
+                text = None
+            else:
+                raise ValueError(f"输入格式错误，期望 2 或 3 列 (@@分隔)，实际 {len(input_list)} 列: {text}")
             assert os.path.exists(image_path), image_path
             assert os.path.exists(audio_path), audio_path
+
+            # 自动生成 caption
+            if text is None or text.strip() == "":
+                if image_captioner is not None:
+                    text = image_captioner.generate(image_path)
+                else:
+                    text = ""
+                    print("[WARN] 无 caption 且未配置 --caption_model_path，使用空字符串")
             
 
             name = os.path.splitext(os.path.basename(image_path))[0] + "-" + os.path.splitext(os.path.basename(audio_path))[0] + f"-seed_{args.seed}"

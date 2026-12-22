@@ -26,6 +26,7 @@ def main():
     parser.add_argument("--n", type=int, default=2700)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--output", required=True)
+    parser.add_argument("--no-check", action="store_true", help="Skip file existence check (for generating JSON on a different machine)")
     args = parser.parse_args()
 
     # Load splits
@@ -59,7 +60,7 @@ def main():
         face_mask_path = os.path.join(data_dir, "face_mask", f"{stem}.png")
 
         # Check video exists (audio can be .wav, .m4a, etc.)
-        if not os.path.exists(video_path):
+        if not args.no_check and not os.path.exists(video_path):
             skipped += 1
             continue
 

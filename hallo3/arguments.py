@@ -87,6 +87,8 @@ def add_others_config_args(parser):
                        help="LTX-2 VAE 音频编码器 checkpoint 路径（传入则用 LTX-2 VAE，否则用 wav2vec）")
     group.add_argument("--face_analysis_model_path", type=str,
                        help="人脸分析模型路径（提取人脸 embedding）")
+    group.add_argument("--caption_model_path", type=str, default=None,
+                       help="图像描述模型路径（BLIP-2），设置后自动从参考图生成 caption，输入文件只需 image@@audio 两列")
 
     return parser
 

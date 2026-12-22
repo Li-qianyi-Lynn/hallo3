@@ -1,0 +1,2 @@
+A young woman sitting near the sea@@my_inference/images/woman_sea.jpg@@my_inference/audios/H1.wav
+A young woman standing in the snow@@my_inference/images/woman_snow.jpg@@my_inference/audios/H1.wav

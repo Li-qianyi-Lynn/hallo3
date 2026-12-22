@@ -1,0 +1,1849 @@
+=== T7 Silent Audio Scan ===
+Mode: DRY RUN
+Threshold: max_volume < -60 dB
+
+SILENT (-80.8 dB): /Volumes/T7/TalkVid/0_1000/q4ilZ6e5Ebk/videoq4ilZ6e5Ebk_scene28.m4a
+  paired mp4: /Volumes/T7/TalkVid/0_1000/q4ilZ6e5Ebk/videoq4ilZ6e5Ebk_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/10001_12000/LM10UgbTcus/videoLM10UgbTcus_scene186.m4a
+  paired mp4: /Volumes/T7/TalkVid/10001_12000/LM10UgbTcus/videoLM10UgbTcus_scene186.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/10001_12000/LM10UgbTcus/videoLM10UgbTcus_scene213.m4a
+  paired mp4: /Volumes/T7/TalkVid/10001_12000/LM10UgbTcus/videoLM10UgbTcus_scene213.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene57.m4a
+  paired mp4: /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene57.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene8.m4a
+  paired mp4: /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene8.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene9.m4a
+  paired mp4: /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene9.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/1001_2000/-PBB2phaQKc/video-PBB2phaQKc_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/1001_2000/-PBB2phaQKc/video-PBB2phaQKc_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/12001_14000/9extdtjVtK8/video9extdtjVtK8_scene3.m4a
+  paired mp4: /Volumes/T7/TalkVid/12001_14000/9extdtjVtK8/video9extdtjVtK8_scene3.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/12001_14000/9extdtjVtK8/video9extdtjVtK8_scene4.m4a
+  paired mp4: /Volumes/T7/TalkVid/12001_14000/9extdtjVtK8/video9extdtjVtK8_scene4.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/12001_14000/9extdtjVtK8/video9extdtjVtK8_scene5.m4a
+  paired mp4: /Volumes/T7/TalkVid/12001_14000/9extdtjVtK8/video9extdtjVtK8_scene5.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/12001_14000/Qa5R7cEk-mU/videoQa5R7cEk-mU_scene5.m4a
+  paired mp4: /Volumes/T7/TalkVid/12001_14000/Qa5R7cEk-mU/videoQa5R7cEk-mU_scene5.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/14001_16000/xjZ0C-KTRJQ/videoxjZ0C-KTRJQ_scene4.m4a
+  paired mp4: /Volumes/T7/TalkVid/14001_16000/xjZ0C-KTRJQ/videoxjZ0C-KTRJQ_scene4.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/18001_20000_av1/9051__Dfg5i26hHk/video9051__Dfg5i26hHk_scene49.m4a
+  paired mp4: /Volumes/T7/TalkVid/18001_20000_av1/9051__Dfg5i26hHk/video9051__Dfg5i26hHk_scene49.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/18001_20000_av1/_Alq9ytW_OO0/video_Alq9ytW_OO0_scene39.m4a
+  paired mp4: /Volumes/T7/TalkVid/18001_20000_av1/_Alq9ytW_OO0/video_Alq9ytW_OO0_scene39.mp4
+SILENT (-76.3 dB): /Volumes/T7/TalkVid/18001_20000_av1/_PLby4B_Cv9k/video_PLby4B_Cv9k_scene47.m4a
+  paired mp4: /Volumes/T7/TalkVid/18001_20000_av1/_PLby4B_Cv9k/video_PLby4B_Cv9k_scene47.mp4
+SILENT (-76.3 dB): /Volumes/T7/TalkVid/18001_20000_av1/_PLby4B_Cv9k/video_PLby4B_Cv9k_scene55.m4a
+  paired mp4: /Volumes/T7/TalkVid/18001_20000_av1/_PLby4B_Cv9k/video_PLby4B_Cv9k_scene55.mp4
+SILENT (-76.3 dB): /Volumes/T7/TalkVid/24001_26000/_98_3cSs4sW4/video_98_3cSs4sW4_scene7.m4a
+  paired mp4: /Volumes/T7/TalkVid/24001_26000/_98_3cSs4sW4/video_98_3cSs4sW4_scene7.mp4
+SILENT (-63.1 dB): /Volumes/T7/TalkVid/28001_30000/_WKYk9nbinsY/video_WKYk9nbinsY_scene33.m4a
+  paired mp4: /Volumes/T7/TalkVid/28001_30000/_WKYk9nbinsY/video_WKYk9nbinsY_scene33.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/28001_30000_av1/5693_f3EFugyVMaU/video5693_f3EFugyVMaU_scene12.m4a
+  paired mp4: /Volumes/T7/TalkVid/28001_30000_av1/5693_f3EFugyVMaU/video5693_f3EFugyVMaU_scene12.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/28001_30000_av1/5931_sAS91gUqCng/video5931_sAS91gUqCng_scene3.m4a
+  paired mp4: /Volumes/T7/TalkVid/28001_30000_av1/5931_sAS91gUqCng/video5931_sAS91gUqCng_scene3.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/28001_30000_av1/_eITcF1yXwHg/video_eITcF1yXwHg_scene7.m4a
+  paired mp4: /Volumes/T7/TalkVid/28001_30000_av1/_eITcF1yXwHg/video_eITcF1yXwHg_scene7.mp4
+SILENT (-74.7 dB): /Volumes/T7/TalkVid/7001_8000/Ci0LVAVsMuQ/videoCi0LVAVsMuQ_scene39.m4a
+  paired mp4: /Volumes/T7/TalkVid/7001_8000/Ci0LVAVsMuQ/videoCi0LVAVsMuQ_scene39.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/8001_9000/PioC9piUXsw/videoPioC9piUXsw_scene71.m4a
+  paired mp4: /Volumes/T7/TalkVid/8001_9000/PioC9piUXsw/videoPioC9piUXsw_scene71.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/8001_9000_av1/2WHor5U-a7c/video2WHor5U-a7c_scene164.m4a
+  paired mp4: /Volumes/T7/TalkVid/8001_9000_av1/2WHor5U-a7c/video2WHor5U-a7c_scene164.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/8001_9000_av1/Sr1gVWoFEzc/videoSr1gVWoFEzc_scene46.m4a
+  paired mp4: /Volumes/T7/TalkVid/8001_9000_av1/Sr1gVWoFEzc/videoSr1gVWoFEzc_scene46.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/9001_10000/1M7Te8JJ07g/video1M7Te8JJ07g_scene3.m4a
+  paired mp4: /Volumes/T7/TalkVid/9001_10000/1M7Te8JJ07g/video1M7Te8JJ07g_scene3.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/9001_10000/3mXehW8ZKAY/video3mXehW8ZKAY_scene3.m4a
+  paired mp4: /Volumes/T7/TalkVid/9001_10000/3mXehW8ZKAY/video3mXehW8ZKAY_scene3.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/9001_10000/gHADKkQxcVU/videogHADKkQxcVU_scene3.m4a
+  paired mp4: /Volumes/T7/TalkVid/9001_10000/gHADKkQxcVU/videogHADKkQxcVU_scene3.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene10.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene10.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene18.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene18.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene23.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene23.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene25.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene25.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene27.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene27.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene35.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene35.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene37.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene37.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene4.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene4.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_-QyM5VsbLSc/video_-QyM5VsbLSc_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_-QyM5VsbLSc/video_-QyM5VsbLSc_scene1.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_-S69LaNcrZA/video_-S69LaNcrZA_scene168.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_-S69LaNcrZA/video_-S69LaNcrZA_scene168.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene14.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene14.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene16.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene16.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene18.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene18.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene19.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene19.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene21.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene21.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene24.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene24.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene3.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene3.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene5.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene5.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene7.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene7.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0zi-CG_iB6w/video_0zi-CG_iB6w_scene14.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_0zi-CG_iB6w/video_0zi-CG_iB6w_scene14.mp4
+SILENT (-63.9 dB): /Volumes/T7/TalkVid/previous_av1/_0zi-CG_iB6w/video_0zi-CG_iB6w_scene253.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_0zi-CG_iB6w/video_0zi-CG_iB6w_scene253.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_2B9b9mUPJik/video_2B9b9mUPJik_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_2B9b9mUPJik/video_2B9b9mUPJik_scene1.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_2B9b9mUPJik/video_2B9b9mUPJik_scene3.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_2B9b9mUPJik/video_2B9b9mUPJik_scene3.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_4CaSXEEqKBU/video_4CaSXEEqKBU_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_4CaSXEEqKBU/video_4CaSXEEqKBU_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_4fuIAXksnHc/video_4fuIAXksnHc_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_4fuIAXksnHc/video_4fuIAXksnHc_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_5sUsl9Al0Cg/video_5sUsl9Al0Cg_scene26.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_5sUsl9Al0Cg/video_5sUsl9Al0Cg_scene26.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_6DYgImG1CKo/video_6DYgImG1CKo_scene3.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_6DYgImG1CKo/video_6DYgImG1CKo_scene3.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_6gVncMNWjuc/video_6gVncMNWjuc_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_6gVncMNWjuc/video_6gVncMNWjuc_scene1.mp4
+SILENT (-63.9 dB): /Volumes/T7/TalkVid/previous_av1/_6pYSbdGiDYw/video_6pYSbdGiDYw_scene32.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_6pYSbdGiDYw/video_6pYSbdGiDYw_scene32.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_6pYSbdGiDYw/video_6pYSbdGiDYw_scene53.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_6pYSbdGiDYw/video_6pYSbdGiDYw_scene53.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene32.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene32.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene36.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene36.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene38.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene38.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene43.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene43.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene45.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene45.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene47.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene47.mp4
+SILENT (-71.2 dB): /Volumes/T7/TalkVid/previous_av1/_8D4AHrKAYig/video_8D4AHrKAYig_scene183.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_8D4AHrKAYig/video_8D4AHrKAYig_scene183.mp4
+SILENT (-62.4 dB): /Volumes/T7/TalkVid/previous_av1/_8l4tADpT9Sg/video_8l4tADpT9Sg_scene43.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_8l4tADpT9Sg/video_8l4tADpT9Sg_scene43.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_8l4tADpT9Sg/video_8l4tADpT9Sg_scene46.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_8l4tADpT9Sg/video_8l4tADpT9Sg_scene46.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_8r4X84HoJfU/video_8r4X84HoJfU_scene40.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_8r4X84HoJfU/video_8r4X84HoJfU_scene40.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_912wFbGcbXA/video_912wFbGcbXA_scene2.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_912wFbGcbXA/video_912wFbGcbXA_scene2.mp4
+SILENT (-60.8 dB): /Volumes/T7/TalkVid/previous_av1/_A2Q_RbCxeQw/video_A2Q_RbCxeQw_scene30.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_A2Q_RbCxeQw/video_A2Q_RbCxeQw_scene30.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_A8LHLbuhS9Y/video_A8LHLbuhS9Y_scene12.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_A8LHLbuhS9Y/video_A8LHLbuhS9Y_scene12.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_AO1yjGkqCxY/video_AO1yjGkqCxY_scene73.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_AO1yjGkqCxY/video_AO1yjGkqCxY_scene73.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ATmJb3bH2E0/video_ATmJb3bH2E0_scene49.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ATmJb3bH2E0/video_ATmJb3bH2E0_scene49.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ATmJb3bH2E0/video_ATmJb3bH2E0_scene50.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ATmJb3bH2E0/video_ATmJb3bH2E0_scene50.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Alplx3TDabE/video_Alplx3TDabE_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Alplx3TDabE/video_Alplx3TDabE_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_AyUSO5-9IOg/video_AyUSO5-9IOg_scene89.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_AyUSO5-9IOg/video_AyUSO5-9IOg_scene89.mp4
+SILENT (-69.5 dB): /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene10.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene10.mp4
+SILENT (-63.1 dB): /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene12.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene12.mp4
+SILENT (-65.7 dB): /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene4.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene4.mp4
+SILENT (-66.8 dB): /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene6.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene6.mp4
+SILENT (-70.3 dB): /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene8.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene8.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene134.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene134.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene135.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene135.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene2.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene2.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene17.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene17.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene18.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene18.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene24.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene24.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene25.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene25.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene32.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene32.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene33.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene33.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene43.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene43.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene49.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene49.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene50.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene50.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene56.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene56.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene57.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene57.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene62.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene62.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene69.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene69.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene70.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene70.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene75.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene75.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene76.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene76.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene81.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene81.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene82.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene82.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene89.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene89.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene90.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene90.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_B_HR2R3xsnQ/video_B_HR2R3xsnQ_scene35.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_B_HR2R3xsnQ/video_B_HR2R3xsnQ_scene35.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_B_dcolY_iPI/video_B_dcolY_iPI_scene34.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_B_dcolY_iPI/video_B_dcolY_iPI_scene34.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Ca_uVamjOC8/video_Ca_uVamjOC8_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ca_uVamjOC8/video_Ca_uVamjOC8_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene106.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene106.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene115.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene115.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene118.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene118.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene136.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene136.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene138.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene138.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene139.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene139.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene141.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene141.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene142.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene142.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene146.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene146.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene149.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene149.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene15.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene15.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene151.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene151.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene153.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene153.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene154.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene154.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene156.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene156.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene157.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene157.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene158.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene158.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene160.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene160.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene163.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene163.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene164.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene164.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene17.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene17.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene172.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene172.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene176.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene176.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene182.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene182.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene184.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene184.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene28.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene30.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene30.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene40.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene40.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene46.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene46.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene54.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene54.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene59.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene59.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene61.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene61.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene63.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene63.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene71.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene71.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene73.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene73.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Dg4lYZGP2TE/video_Dg4lYZGP2TE_scene51.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Dg4lYZGP2TE/video_Dg4lYZGP2TE_scene51.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_EZdGmiPVvfM/video_EZdGmiPVvfM_scene27.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_EZdGmiPVvfM/video_EZdGmiPVvfM_scene27.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_GKHi60fOulI/video_GKHi60fOulI_scene109.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_GKHi60fOulI/video_GKHi60fOulI_scene109.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HGdr4GufN2g/video_HGdr4GufN2g_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_HGdr4GufN2g/video_HGdr4GufN2g_scene1.mp4
+SILENT (-60.5 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene26.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene26.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene28.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene39.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene39.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene41.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene41.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene43.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene43.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene45.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene45.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene47.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene47.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene49.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene49.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HULzJ66fScc/video_HULzJ66fScc_scene185.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_HULzJ66fScc/video_HULzJ66fScc_scene185.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_JuhDpZ9uQY4/video_JuhDpZ9uQY4_scene221.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_JuhDpZ9uQY4/video_JuhDpZ9uQY4_scene221.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_KD3ARvRnRgc/video_KD3ARvRnRgc_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_KD3ARvRnRgc/video_KD3ARvRnRgc_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_KNAWp2S3w94/video_KNAWp2S3w94_scene8.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_KNAWp2S3w94/video_KNAWp2S3w94_scene8.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_KTBubB2uTYo/video_KTBubB2uTYo_scene67.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_KTBubB2uTYo/video_KTBubB2uTYo_scene67.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene22.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene22.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene25.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene25.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene28.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene30.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene30.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene32.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene32.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene39.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene39.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_LXsjRanTp4U/video_LXsjRanTp4U_scene44.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_LXsjRanTp4U/video_LXsjRanTp4U_scene44.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_LXsjRanTp4U/video_LXsjRanTp4U_scene89.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_LXsjRanTp4U/video_LXsjRanTp4U_scene89.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_M69NaqGLfwI/video_M69NaqGLfwI_scene56.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_M69NaqGLfwI/video_M69NaqGLfwI_scene56.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_MaO1uCd-gLY/video_MaO1uCd-gLY_scene142.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_MaO1uCd-gLY/video_MaO1uCd-gLY_scene142.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Mrn0P5wGKV4/video_Mrn0P5wGKV4_scene39.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Mrn0P5wGKV4/video_Mrn0P5wGKV4_scene39.mp4
+SILENT (-64.7 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene115.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene115.mp4
+SILENT (-62.4 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene279.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene279.mp4
+SILENT (-66.2 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene287.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene287.mp4
+SILENT (-65.2 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene288.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene288.mp4
+SILENT (-63.1 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene335.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene335.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene351.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene351.mp4
+SILENT (-63.1 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene49.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene49.mp4
+SILENT (-65.7 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene98.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene98.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Ogild8PjK6c/video_Ogild8PjK6c_scene79.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ogild8PjK6c/video_Ogild8PjK6c_scene79.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_PZ7YERWPftA/video_PZ7YERWPftA_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_PZ7YERWPftA/video_PZ7YERWPftA_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Pm0fatRmdsE/video_Pm0fatRmdsE_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Pm0fatRmdsE/video_Pm0fatRmdsE_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_QM0Df07thzw/video_QM0Df07thzw_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_QM0Df07thzw/video_QM0Df07thzw_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_QW3KRaz4aI4/video_QW3KRaz4aI4_scene214.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_QW3KRaz4aI4/video_QW3KRaz4aI4_scene214.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Qi5mKV40Kmw/video_Qi5mKV40Kmw_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Qi5mKV40Kmw/video_Qi5mKV40Kmw_scene1.mp4
+SILENT (-61.1 dB): /Volumes/T7/TalkVid/previous_av1/_Qi5mKV40Kmw/video_Qi5mKV40Kmw_scene10.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Qi5mKV40Kmw/video_Qi5mKV40Kmw_scene10.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_RRqCtqZO27w/video_RRqCtqZO27w_scene28.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_RRqCtqZO27w/video_RRqCtqZO27w_scene28.mp4
+SILENT (-60.2 dB): /Volumes/T7/TalkVid/previous_av1/_RhGcuxxIMjM/video_RhGcuxxIMjM_scene6.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_RhGcuxxIMjM/video_RhGcuxxIMjM_scene6.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Ri8XQ1tkPu0/video_Ri8XQ1tkPu0_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ri8XQ1tkPu0/video_Ri8XQ1tkPu0_scene1.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_RpH712Iir_4/video_RpH712Iir_4_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_RpH712Iir_4/video_RpH712Iir_4_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_RpH712Iir_4/video_RpH712Iir_4_scene2.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_RpH712Iir_4/video_RpH712Iir_4_scene2.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_SAuVqhWVsnA/video_SAuVqhWVsnA_scene21.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_SAuVqhWVsnA/video_SAuVqhWVsnA_scene21.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_SNDpXCEyFNc/video_SNDpXCEyFNc_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_SNDpXCEyFNc/video_SNDpXCEyFNc_scene1.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_SkxppG-umTI/video_SkxppG-umTI_scene324.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_SkxppG-umTI/video_SkxppG-umTI_scene324.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_Swa7C-IR2PI/video_Swa7C-IR2PI_scene4.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Swa7C-IR2PI/video_Swa7C-IR2PI_scene4.mp4
+SILENT (-60.5 dB): /Volumes/T7/TalkVid/previous_av1/_UW6-vCR8rSU/video_UW6-vCR8rSU_scene32.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_UW6-vCR8rSU/video_UW6-vCR8rSU_scene32.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_UY17uW7Kmqc/video_UY17uW7Kmqc_scene23.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_UY17uW7Kmqc/video_UY17uW7Kmqc_scene23.mp4
+SILENT (-63.9 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene10.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene10.mp4
+SILENT (-69.5 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene12.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene12.mp4
+SILENT (-66.8 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene14.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene14.mp4
+SILENT (-71.2 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene16.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene16.mp4
+SILENT (-73.4 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene20.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene20.mp4
+SILENT (-69.5 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene24.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene24.mp4
+SILENT (-66.8 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene32.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene32.mp4
+SILENT (-71.2 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene41.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene41.mp4
+SILENT (-74.7 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene42.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene42.mp4
+SILENT (-76.3 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene49.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene49.mp4
+SILENT (-62.0 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene50.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene50.mp4
+SILENT (-63.1 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene59.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene59.mp4
+SILENT (-62.7 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene6.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene6.mp4
+SILENT (-63.9 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene68.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene68.mp4
+SILENT (-67.4 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene9.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene9.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_W1nPY85dwv0/video_W1nPY85dwv0_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_W1nPY85dwv0/video_W1nPY85dwv0_scene1.mp4
+SILENT (-61.1 dB): /Volumes/T7/TalkVid/previous_av1/_WJI395I1qVs/video_WJI395I1qVs_scene8.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WJI395I1qVs/video_WJI395I1qVs_scene8.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene22.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene22.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene23.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene23.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene26.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene26.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene29.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene29.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene32.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene32.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene35.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene35.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene38.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene38.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene41.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene41.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene46.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene46.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene49.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene49.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene52.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene52.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene55.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene55.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene57.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene57.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene58.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene58.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene61.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene61.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene64.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene64.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Y6BMDNtNiQk/video_Y6BMDNtNiQk_scene2.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_Y6BMDNtNiQk/video_Y6BMDNtNiQk_scene2.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_YAVUS-QUe_c/video_YAVUS-QUe_c_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_YAVUS-QUe_c/video_YAVUS-QUe_c_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_YJXUOJKtn8o/video_YJXUOJKtn8o_scene147.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_YJXUOJKtn8o/video_YJXUOJKtn8o_scene147.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_YK3fvLH70U0/video_YK3fvLH70U0_scene2.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_YK3fvLH70U0/video_YK3fvLH70U0_scene2.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_ZCRR2QX0mtw/video_ZCRR2QX0mtw_scene97.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ZCRR2QX0mtw/video_ZCRR2QX0mtw_scene97.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ZVWg18AXXuE/video_ZVWg18AXXuE_scene9.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ZVWg18AXXuE/video_ZVWg18AXXuE_scene9.mp4
+SILENT (-66.2 dB): /Volumes/T7/TalkVid/previous_av1/__oxx-cXDZbg/video__oxx-cXDZbg_scene173.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/__oxx-cXDZbg/video__oxx-cXDZbg_scene173.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_a4jpQ1dys-Q/video_a4jpQ1dys-Q_scene59.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_a4jpQ1dys-Q/video_a4jpQ1dys-Q_scene59.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_aMTN_-_0aFU/video_aMTN_-_0aFU_scene159.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_aMTN_-_0aFU/video_aMTN_-_0aFU_scene159.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene15.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene15.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene17.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene17.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene28.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene30.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene30.mp4
+SILENT (-64.7 dB): /Volumes/T7/TalkVid/previous_av1/_b59AtA4_djQ/video_b59AtA4_djQ_scene25.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b59AtA4_djQ/video_b59AtA4_djQ_scene25.mp4
+SILENT (-62.7 dB): /Volumes/T7/TalkVid/previous_av1/_b59AtA4_djQ/video_b59AtA4_djQ_scene29.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b59AtA4_djQ/video_b59AtA4_djQ_scene29.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene118.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene118.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene131.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene131.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene138.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene138.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene306.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene306.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene325.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene325.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene335.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene335.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene352.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene352.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene367.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene367.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene483.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene483.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene522.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene522.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene606.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene606.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene14.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene14.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene16.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene16.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene4.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene4.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene8.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene8.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene31.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene31.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene35.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene35.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene47.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene47.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene58.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene58.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene73.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene73.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene75.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene75.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene85.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene85.mp4
+SILENT (-65.2 dB): /Volumes/T7/TalkVid/previous_av1/_c6oMkRY0sPQ/video_c6oMkRY0sPQ_scene4.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_c6oMkRY0sPQ/video_c6oMkRY0sPQ_scene4.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene153.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene153.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene266.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene266.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene272.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene272.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene276.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene276.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene72.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene72.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_fjmT3X7zDc0/video_fjmT3X7zDc0_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_fjmT3X7zDc0/video_fjmT3X7zDc0_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ft4-dwaD3Lg/video_ft4-dwaD3Lg_scene134.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ft4-dwaD3Lg/video_ft4-dwaD3Lg_scene134.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_hblks-lQhVo/video_hblks-lQhVo_scene66.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_hblks-lQhVo/video_hblks-lQhVo_scene66.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_hjer379ONJo/video_hjer379ONJo_scene81.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_hjer379ONJo/video_hjer379ONJo_scene81.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene1.mp4
+SILENT (-62.7 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene28.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene28.mp4
+SILENT (-61.1 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene31.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene31.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene43.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene43.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene46.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene46.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene53.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene53.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene58.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene58.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene61.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene61.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene22.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene22.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene24.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene24.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene28.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene30.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene30.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene32.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene32.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene34.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene34.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene37.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene37.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene39.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene39.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene41.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene41.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene43.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene43.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene45.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene45.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene47.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene47.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene49.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene49.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene51.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene51.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ji8kKMSLEQo/video_ji8kKMSLEQo_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ji8kKMSLEQo/video_ji8kKMSLEQo_scene1.mp4
+SILENT (-63.5 dB): /Volumes/T7/TalkVid/previous_av1/_ji8kKMSLEQo/video_ji8kKMSLEQo_scene5.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ji8kKMSLEQo/video_ji8kKMSLEQo_scene5.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_kYfNvmF0Bqw/video_kYfNvmF0Bqw_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_kYfNvmF0Bqw/video_kYfNvmF0Bqw_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_kYrdMkhhDWY/video_kYrdMkhhDWY_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_kYrdMkhhDWY/video_kYrdMkhhDWY_scene1.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene17.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene17.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene18.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene18.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene30.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene30.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene32.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene32.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene33.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene33.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene35.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene35.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene38.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene38.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene43.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene43.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene44.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene44.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene45.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene45.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene46.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene46.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene49.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene49.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene50.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene50.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene52.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene52.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene56.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene56.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene20.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene20.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene22.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene22.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene26.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene26.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene28.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene30.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene30.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene32.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene32.mp4
+SILENT (-78.3 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene35.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene35.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene37.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene37.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene39.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene39.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_mCVIpU2_aWA/video_mCVIpU2_aWA_scene15.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_mCVIpU2_aWA/video_mCVIpU2_aWA_scene15.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_mCVIpU2_aWA/video_mCVIpU2_aWA_scene25.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_mCVIpU2_aWA/video_mCVIpU2_aWA_scene25.mp4
+SILENT (-999.0 dB): /Volumes/T7/TalkVid/previous_av1/_mCVIpU2_aWA/video_mCVIpU2_aWA_scene46.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_mCVIpU2_aWA/video_mCVIpU2_aWA_scene46.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_mhEIWzD-pmU/video_mhEIWzD-pmU_scene106.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_mhEIWzD-pmU/video_mhEIWzD-pmU_scene106.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_mhEIWzD-pmU/video_mhEIWzD-pmU_scene12.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_mhEIWzD-pmU/video_mhEIWzD-pmU_scene12.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_mhEIWzD-pmU/video_mhEIWzD-pmU_scene73.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_mhEIWzD-pmU/video_mhEIWzD-pmU_scene73.mp4
+SILENT (-74.7 dB): /Volumes/T7/TalkVid/previous_av1/_n9CsQzZaxn0/video_n9CsQzZaxn0_scene18.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_n9CsQzZaxn0/video_n9CsQzZaxn0_scene18.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_nwOGZYHQiss/video_nwOGZYHQiss_scene16.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_nwOGZYHQiss/video_nwOGZYHQiss_scene16.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_o6OXNpTMVCg/video_o6OXNpTMVCg_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_o6OXNpTMVCg/video_o6OXNpTMVCg_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_o6OXNpTMVCg/video_o6OXNpTMVCg_scene67.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_o6OXNpTMVCg/video_o6OXNpTMVCg_scene67.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_oliKAZi_LS0/video_oliKAZi_LS0_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_oliKAZi_LS0/video_oliKAZi_LS0_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ooGCQ0-KurY/video_ooGCQ0-KurY_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ooGCQ0-KurY/video_ooGCQ0-KurY_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene23.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene23.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene25.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene25.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene27.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene27.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene29.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene29.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene31.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene31.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene33.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene33.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene36.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene36.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene38.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene38.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene40.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene40.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene42.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene42.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene44.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene44.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene46.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene46.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene48.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene48.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene10.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene10.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene101.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene101.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene103.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene103.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene105.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene105.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene107.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene107.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene109.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene109.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene12.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene12.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene126.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene126.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene128.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene128.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene132.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene132.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene134.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene134.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene136.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene136.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene138.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene138.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene14.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene14.mp4
+SILENT (-80.8 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene141.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene141.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene167.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene167.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene168.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene168.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene171.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene171.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene174.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene174.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene177.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene177.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene180.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene180.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene183.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene183.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene186.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene186.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene191.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene191.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene194.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene194.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene197.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene197.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene200.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene200.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene202.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene202.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene203.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene203.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene206.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene206.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene209.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene209.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene228.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene228.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene230.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene230.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene234.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene234.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene236.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene236.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene238.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene238.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene240.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene240.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene244.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene244.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene246.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene246.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene248.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene248.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene250.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene250.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene252.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene252.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene254.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene254.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene256.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene256.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene27.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene27.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene278.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene278.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene282.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene282.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene284.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene284.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene288.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene288.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene29.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene29.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene290.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene290.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene292.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene292.mp4
+SILENT (-61.7 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene30.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene30.mp4
+SILENT (-60.5 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene328.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene328.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene330.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene330.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene341.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene341.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene343.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene343.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene345.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene345.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene347.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene347.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene349.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene349.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene351.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene351.mp4
+SILENT (-62.7 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene375.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene375.mp4
+SILENT (-62.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene378.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene378.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene393.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene393.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene4.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene4.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene400.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene400.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene405.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene405.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene408.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene408.mp4
+SILENT (-63.9 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene43.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene43.mp4
+SILENT (-61.4 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene54.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene54.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene6.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene6.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene86.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene86.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene88.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene88.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene90.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene90.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene92.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene92.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene94.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene94.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene97.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene97.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene99.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene99.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p_95KCYzxi8/video_p_95KCYzxi8_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_p_95KCYzxi8/video_p_95KCYzxi8_scene1.mp4
+SILENT (-76.3 dB): /Volumes/T7/TalkVid/previous_av1/_q2Xj5Pt9OWA/video_q2Xj5Pt9OWA_scene33.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_q2Xj5Pt9OWA/video_q2Xj5Pt9OWA_scene33.mp4
+SILENT (-60.8 dB): /Volumes/T7/TalkVid/previous_av1/_qzOXWbD4SUQ/video_qzOXWbD4SUQ_scene19.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_qzOXWbD4SUQ/video_qzOXWbD4SUQ_scene19.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_rJKxgyX8NHw/video_rJKxgyX8NHw_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_rJKxgyX8NHw/video_rJKxgyX8NHw_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_rOWufffoVyQ/video_rOWufffoVyQ_scene3.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_rOWufffoVyQ/video_rOWufffoVyQ_scene3.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene100.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene100.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene22.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene22.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene26.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene26.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene28.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene53.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene53.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene60.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene60.mp4
+SILENT (-60.2 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene76.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene76.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene77.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene77.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene80.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene80.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene83.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene83.mp4
+SILENT (-60.2 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene85.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene85.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene94.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene94.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene97.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene97.mp4
+SILENT (-62.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene99.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene99.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_tcIuAJ-jaSg/video_tcIuAJ-jaSg_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_tcIuAJ-jaSg/video_tcIuAJ-jaSg_scene1.mp4
+SILENT (-68.0 dB): /Volumes/T7/TalkVid/previous_av1/_tcIuAJ-jaSg/video_tcIuAJ-jaSg_scene7.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_tcIuAJ-jaSg/video_tcIuAJ-jaSg_scene7.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_uiNB-6SuqVA/video_uiNB-6SuqVA_scene60.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_uiNB-6SuqVA/video_uiNB-6SuqVA_scene60.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_ulOP8V3azF8/video_ulOP8V3azF8_scene11.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_ulOP8V3azF8/video_ulOP8V3azF8_scene11.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_wB8mr4iViy0/video_wB8mr4iViy0_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_wB8mr4iViy0/video_wB8mr4iViy0_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_wB8mr4iViy0/video_wB8mr4iViy0_scene34.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_wB8mr4iViy0/video_wB8mr4iViy0_scene34.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_wB8mr4iViy0/video_wB8mr4iViy0_scene35.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_wB8mr4iViy0/video_wB8mr4iViy0_scene35.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_wOhLMEKLTKE/video_wOhLMEKLTKE_scene26.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_wOhLMEKLTKE/video_wOhLMEKLTKE_scene26.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_wOhLMEKLTKE/video_wOhLMEKLTKE_scene30.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_wOhLMEKLTKE/video_wOhLMEKLTKE_scene30.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_wOhLMEKLTKE/video_wOhLMEKLTKE_scene37.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_wOhLMEKLTKE/video_wOhLMEKLTKE_scene37.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_wlDITPrP8Nw/video_wlDITPrP8Nw_scene1.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_wlDITPrP8Nw/video_wlDITPrP8Nw_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_wlDITPrP8Nw/video_wlDITPrP8Nw_scene116.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_wlDITPrP8Nw/video_wlDITPrP8Nw_scene116.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_xMaSXffJLMw/video_xMaSXffJLMw_scene2.m4a
+  paired mp4: /Volumes/T7/TalkVid/previous_av1/_xMaSXffJLMw/video_xMaSXffJLMw_scene2.mp4
+
+=== SUMMARY ===
+Silent found: 463
+Mode: DRY RUN — no files deleted
+  Done scanning TalkVid.
+--- Scanning: /Volumes/T7/TalkVid_8k_clips/audios ---
+  Total .m4a files: 4896
+  Done scanning TalkVid_8k_clips.
+
+SILENT (-60.2 dB): /Volumes/T7/TalkVid/previous_av1/_RhGcuxxIMjM/video_RhGcuxxIMjM_scene6.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_RhGcuxxIMjM/video_RhGcuxxIMjM_scene6.mp4
+SILENT (-60.2 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene76.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene76.mp4
+SILENT (-60.2 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene85.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene85.mp4
+SILENT (-60.5 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene26.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene26.mp4
+SILENT (-60.5 dB): /Volumes/T7/TalkVid/previous_av1/_UW6-vCR8rSU/video_UW6-vCR8rSU_scene32.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_UW6-vCR8rSU/video_UW6-vCR8rSU_scene32.mp4
+SILENT (-60.5 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene328.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene328.mp4
+SILENT (-60.8 dB): /Volumes/T7/TalkVid/previous_av1/_A2Q_RbCxeQw/video_A2Q_RbCxeQw_scene30.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_A2Q_RbCxeQw/video_A2Q_RbCxeQw_scene30.mp4
+SILENT (-60.8 dB): /Volumes/T7/TalkVid/previous_av1/_qzOXWbD4SUQ/video_qzOXWbD4SUQ_scene19.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_qzOXWbD4SUQ/video_qzOXWbD4SUQ_scene19.mp4
+SILENT (-61.1 dB): /Volumes/T7/TalkVid/previous_av1/_Qi5mKV40Kmw/video_Qi5mKV40Kmw_scene10.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Qi5mKV40Kmw/video_Qi5mKV40Kmw_scene10.mp4
+SILENT (-61.1 dB): /Volumes/T7/TalkVid/previous_av1/_WJI395I1qVs/video_WJI395I1qVs_scene8.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WJI395I1qVs/video_WJI395I1qVs_scene8.mp4
+SILENT (-61.1 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene31.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene31.mp4
+SILENT (-61.4 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene54.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene54.mp4
+SILENT (-61.7 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene30.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene30.mp4
+SILENT (-62.0 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene50.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene50.mp4
+SILENT (-62.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene378.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene378.mp4
+SILENT (-62.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene99.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene99.mp4
+SILENT (-62.4 dB): /Volumes/T7/TalkVid/previous_av1/_8l4tADpT9Sg/video_8l4tADpT9Sg_scene43.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_8l4tADpT9Sg/video_8l4tADpT9Sg_scene43.mp4
+SILENT (-62.4 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene279.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene279.mp4
+SILENT (-62.7 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene6.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene6.mp4
+SILENT (-62.7 dB): /Volumes/T7/TalkVid/previous_av1/_b59AtA4_djQ/video_b59AtA4_djQ_scene29.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b59AtA4_djQ/video_b59AtA4_djQ_scene29.mp4
+SILENT (-62.7 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene28.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene28.mp4
+SILENT (-62.7 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene375.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene375.mp4
+SILENT (-63.1 dB): /Volumes/T7/TalkVid/28001_30000/_WKYk9nbinsY/video_WKYk9nbinsY_scene33.m4a
+  paired mp4      : /Volumes/T7/TalkVid/28001_30000/_WKYk9nbinsY/video_WKYk9nbinsY_scene33.mp4
+SILENT (-63.1 dB): /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene12.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene12.mp4
+SILENT (-63.1 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene335.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene335.mp4
+SILENT (-63.1 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene49.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene49.mp4
+SILENT (-63.1 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene59.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene59.mp4
+SILENT (-63.5 dB): /Volumes/T7/TalkVid/previous_av1/_ji8kKMSLEQo/video_ji8kKMSLEQo_scene5.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ji8kKMSLEQo/video_ji8kKMSLEQo_scene5.mp4
+SILENT (-63.9 dB): /Volumes/T7/TalkVid/previous_av1/_0zi-CG_iB6w/video_0zi-CG_iB6w_scene253.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_0zi-CG_iB6w/video_0zi-CG_iB6w_scene253.mp4
+SILENT (-63.9 dB): /Volumes/T7/TalkVid/previous_av1/_6pYSbdGiDYw/video_6pYSbdGiDYw_scene32.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_6pYSbdGiDYw/video_6pYSbdGiDYw_scene32.mp4
+SILENT (-63.9 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene10.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene10.mp4
+SILENT (-63.9 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene68.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene68.mp4
+SILENT (-63.9 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene43.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene43.mp4
+SILENT (-64.7 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene115.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene115.mp4
+SILENT (-64.7 dB): /Volumes/T7/TalkVid/previous_av1/_b59AtA4_djQ/video_b59AtA4_djQ_scene25.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b59AtA4_djQ/video_b59AtA4_djQ_scene25.mp4
+SILENT (-65.2 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene288.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene288.mp4
+SILENT (-65.2 dB): /Volumes/T7/TalkVid/previous_av1/_c6oMkRY0sPQ/video_c6oMkRY0sPQ_scene4.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_c6oMkRY0sPQ/video_c6oMkRY0sPQ_scene4.mp4
+SILENT (-65.7 dB): /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene4.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene4.mp4
+SILENT (-65.7 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene98.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene98.mp4
+SILENT (-66.2 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene287.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene287.mp4
+SILENT (-66.2 dB): /Volumes/T7/TalkVid/previous_av1/__oxx-cXDZbg/video__oxx-cXDZbg_scene173.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/__oxx-cXDZbg/video__oxx-cXDZbg_scene173.mp4
+SILENT (-66.8 dB): /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene6.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene6.mp4
+SILENT (-66.8 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene14.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene14.mp4
+SILENT (-66.8 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene32.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene32.mp4
+SILENT (-67.4 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene9.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene9.mp4
+SILENT (-68.0 dB): /Volumes/T7/TalkVid/previous_av1/_tcIuAJ-jaSg/video_tcIuAJ-jaSg_scene7.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_tcIuAJ-jaSg/video_tcIuAJ-jaSg_scene7.mp4
+SILENT (-69.5 dB): /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene10.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene10.mp4
+SILENT (-69.5 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene12.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene12.mp4
+SILENT (-69.5 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene24.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene24.mp4
+SILENT (-70.3 dB): /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene8.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_B-CVQKRcwrM/video_B-CVQKRcwrM_scene8.mp4
+SILENT (-71.2 dB): /Volumes/T7/TalkVid/previous_av1/_8D4AHrKAYig/video_8D4AHrKAYig_scene183.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_8D4AHrKAYig/video_8D4AHrKAYig_scene183.mp4
+SILENT (-71.2 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene16.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene16.mp4
+SILENT (-71.2 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene41.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene41.mp4
+SILENT (-73.4 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene20.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene20.mp4
+SILENT (-74.7 dB): /Volumes/T7/TalkVid/7001_8000/Ci0LVAVsMuQ/videoCi0LVAVsMuQ_scene39.m4a
+  paired mp4      : /Volumes/T7/TalkVid/7001_8000/Ci0LVAVsMuQ/videoCi0LVAVsMuQ_scene39.mp4
+SILENT (-74.7 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene42.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene42.mp4
+SILENT (-74.7 dB): /Volumes/T7/TalkVid/previous_av1/_n9CsQzZaxn0/video_n9CsQzZaxn0_scene18.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_n9CsQzZaxn0/video_n9CsQzZaxn0_scene18.mp4
+SILENT (-76.3 dB): /Volumes/T7/TalkVid/18001_20000_av1/_PLby4B_Cv9k/video_PLby4B_Cv9k_scene47.m4a
+  paired mp4      : /Volumes/T7/TalkVid/18001_20000_av1/_PLby4B_Cv9k/video_PLby4B_Cv9k_scene47.mp4
+SILENT (-76.3 dB): /Volumes/T7/TalkVid/18001_20000_av1/_PLby4B_Cv9k/video_PLby4B_Cv9k_scene55.m4a
+  paired mp4      : /Volumes/T7/TalkVid/18001_20000_av1/_PLby4B_Cv9k/video_PLby4B_Cv9k_scene55.mp4
+SILENT (-76.3 dB): /Volumes/T7/TalkVid/24001_26000/_98_3cSs4sW4/video_98_3cSs4sW4_scene7.m4a
+  paired mp4      : /Volumes/T7/TalkVid/24001_26000/_98_3cSs4sW4/video_98_3cSs4sW4_scene7.mp4
+SILENT (-76.3 dB): /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene49.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ud_vUztJhe8/video_Ud_vUztJhe8_scene49.mp4
+SILENT (-76.3 dB): /Volumes/T7/TalkVid/previous_av1/_q2Xj5Pt9OWA/video_q2Xj5Pt9OWA_scene33.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_q2Xj5Pt9OWA/video_q2Xj5Pt9OWA_scene33.mp4
+SILENT (-78.3 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene35.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene35.mp4
+SILENT (-80.8 dB): /Volumes/T7/TalkVid/0_1000/q4ilZ6e5Ebk/videoq4ilZ6e5Ebk_scene28.m4a
+  paired mp4      : /Volumes/T7/TalkVid/0_1000/q4ilZ6e5Ebk/videoq4ilZ6e5Ebk_scene28.mp4
+SILENT (-80.8 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene141.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene141.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_6pYSbdGiDYw/video_6pYSbdGiDYw_scene53.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_6pYSbdGiDYw/video_6pYSbdGiDYw_scene53.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene90.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene90.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene71.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene71.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_SNDpXCEyFNc/video_SNDpXCEyFNc_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_SNDpXCEyFNc/video_SNDpXCEyFNc_scene1.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene28.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene28.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_wOhLMEKLTKE/video_wOhLMEKLTKE_scene26.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_wOhLMEKLTKE/video_wOhLMEKLTKE_scene26.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_wOhLMEKLTKE/video_wOhLMEKLTKE_scene30.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_wOhLMEKLTKE/video_wOhLMEKLTKE_scene30.mp4
+SILENT (-84.3 dB): /Volumes/T7/TalkVid/previous_av1/_wOhLMEKLTKE/video_wOhLMEKLTKE_scene37.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_wOhLMEKLTKE/video_wOhLMEKLTKE_scene37.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene18.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene18.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene27.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene27.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene35.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene35.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene4.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene4.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_A8LHLbuhS9Y/video_A8LHLbuhS9Y_scene12.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_A8LHLbuhS9Y/video_A8LHLbuhS9Y_scene12.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene17.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene17.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene18.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene18.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene24.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene24.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene25.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene25.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene32.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene32.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene33.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene33.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene43.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene43.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene49.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene49.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene50.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene50.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene56.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene56.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene57.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene57.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene62.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene62.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene69.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene69.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene70.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene70.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene75.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene75.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene76.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene76.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene81.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene81.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene82.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene82.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene89.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BO7MOdsuB5k/video_BO7MOdsuB5k_scene89.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene54.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene54.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene63.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene63.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_PZ7YERWPftA/video_PZ7YERWPftA_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_PZ7YERWPftA/video_PZ7YERWPftA_scene1.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene57.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene57.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene17.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene17.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_oliKAZi_LS0/video_oliKAZi_LS0_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_oliKAZi_LS0/video_oliKAZi_LS0_scene1.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene12.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene12.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene132.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene132.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene134.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene134.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene202.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene202.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene230.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene230.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene6.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene6.mp4
+SILENT (-90.3 dB): /Volumes/T7/TalkVid/previous_av1/_ulOP8V3azF8/video_ulOP8V3azF8_scene11.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ulOP8V3azF8/video_ulOP8V3azF8_scene11.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/10001_12000/LM10UgbTcus/videoLM10UgbTcus_scene186.m4a
+  paired mp4      : /Volumes/T7/TalkVid/10001_12000/LM10UgbTcus/videoLM10UgbTcus_scene186.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/10001_12000/LM10UgbTcus/videoLM10UgbTcus_scene213.m4a
+  paired mp4      : /Volumes/T7/TalkVid/10001_12000/LM10UgbTcus/videoLM10UgbTcus_scene213.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene57.m4a
+  paired mp4      : /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene57.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene8.m4a
+  paired mp4      : /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene8.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene9.m4a
+  paired mp4      : /Volumes/T7/TalkVid/10001_12000/eYvqp4fd9ac/videoeYvqp4fd9ac_scene9.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/12001_14000/9extdtjVtK8/video9extdtjVtK8_scene3.m4a
+  paired mp4      : /Volumes/T7/TalkVid/12001_14000/9extdtjVtK8/video9extdtjVtK8_scene3.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/12001_14000/9extdtjVtK8/video9extdtjVtK8_scene4.m4a
+  paired mp4      : /Volumes/T7/TalkVid/12001_14000/9extdtjVtK8/video9extdtjVtK8_scene4.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/12001_14000/9extdtjVtK8/video9extdtjVtK8_scene5.m4a
+  paired mp4      : /Volumes/T7/TalkVid/12001_14000/9extdtjVtK8/video9extdtjVtK8_scene5.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/18001_20000_av1/_Alq9ytW_OO0/video_Alq9ytW_OO0_scene39.m4a
+  paired mp4      : /Volumes/T7/TalkVid/18001_20000_av1/_Alq9ytW_OO0/video_Alq9ytW_OO0_scene39.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/28001_30000_av1/5693_f3EFugyVMaU/video5693_f3EFugyVMaU_scene12.m4a
+  paired mp4      : /Volumes/T7/TalkVid/28001_30000_av1/5693_f3EFugyVMaU/video5693_f3EFugyVMaU_scene12.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/8001_9000/PioC9piUXsw/videoPioC9piUXsw_scene71.m4a
+  paired mp4      : /Volumes/T7/TalkVid/8001_9000/PioC9piUXsw/videoPioC9piUXsw_scene71.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/8001_9000_av1/2WHor5U-a7c/video2WHor5U-a7c_scene164.m4a
+  paired mp4      : /Volumes/T7/TalkVid/8001_9000_av1/2WHor5U-a7c/video2WHor5U-a7c_scene164.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/8001_9000_av1/Sr1gVWoFEzc/videoSr1gVWoFEzc_scene46.m4a
+  paired mp4      : /Volumes/T7/TalkVid/8001_9000_av1/Sr1gVWoFEzc/videoSr1gVWoFEzc_scene46.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene10.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene10.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene23.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene23.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene25.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene25.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene37.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_-QoYVG14a9A/video_-QoYVG14a9A_scene37.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_-QyM5VsbLSc/video_-QyM5VsbLSc_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_-QyM5VsbLSc/video_-QyM5VsbLSc_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene14.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene14.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene16.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene16.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene18.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene18.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene19.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene19.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene21.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene21.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene24.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene24.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene3.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene3.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene5.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene5.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene7.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_0r0h5hvwq-A/video_0r0h5hvwq-A_scene7.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_0zi-CG_iB6w/video_0zi-CG_iB6w_scene14.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_0zi-CG_iB6w/video_0zi-CG_iB6w_scene14.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_2B9b9mUPJik/video_2B9b9mUPJik_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_2B9b9mUPJik/video_2B9b9mUPJik_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_4CaSXEEqKBU/video_4CaSXEEqKBU_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_4CaSXEEqKBU/video_4CaSXEEqKBU_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_4fuIAXksnHc/video_4fuIAXksnHc_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_4fuIAXksnHc/video_4fuIAXksnHc_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_5sUsl9Al0Cg/video_5sUsl9Al0Cg_scene26.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_5sUsl9Al0Cg/video_5sUsl9Al0Cg_scene26.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_6DYgImG1CKo/video_6DYgImG1CKo_scene3.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_6DYgImG1CKo/video_6DYgImG1CKo_scene3.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_6gVncMNWjuc/video_6gVncMNWjuc_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_6gVncMNWjuc/video_6gVncMNWjuc_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene32.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene32.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene36.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene36.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene38.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene38.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene43.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene43.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene45.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene45.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene47.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_7BXlrH1ZpBA/video_7BXlrH1ZpBA_scene47.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_8l4tADpT9Sg/video_8l4tADpT9Sg_scene46.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_8l4tADpT9Sg/video_8l4tADpT9Sg_scene46.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_8r4X84HoJfU/video_8r4X84HoJfU_scene40.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_8r4X84HoJfU/video_8r4X84HoJfU_scene40.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_912wFbGcbXA/video_912wFbGcbXA_scene2.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_912wFbGcbXA/video_912wFbGcbXA_scene2.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_AO1yjGkqCxY/video_AO1yjGkqCxY_scene73.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_AO1yjGkqCxY/video_AO1yjGkqCxY_scene73.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ATmJb3bH2E0/video_ATmJb3bH2E0_scene49.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ATmJb3bH2E0/video_ATmJb3bH2E0_scene49.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ATmJb3bH2E0/video_ATmJb3bH2E0_scene50.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ATmJb3bH2E0/video_ATmJb3bH2E0_scene50.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Alplx3TDabE/video_Alplx3TDabE_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Alplx3TDabE/video_Alplx3TDabE_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_AyUSO5-9IOg/video_AyUSO5-9IOg_scene89.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_AyUSO5-9IOg/video_AyUSO5-9IOg_scene89.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene134.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene134.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene135.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene135.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene2.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_BDqvzFY72mg/video_BDqvzFY72mg_scene2.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_B_HR2R3xsnQ/video_B_HR2R3xsnQ_scene35.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_B_HR2R3xsnQ/video_B_HR2R3xsnQ_scene35.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_B_dcolY_iPI/video_B_dcolY_iPI_scene34.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_B_dcolY_iPI/video_B_dcolY_iPI_scene34.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Ca_uVamjOC8/video_Ca_uVamjOC8_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ca_uVamjOC8/video_Ca_uVamjOC8_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene106.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene106.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene115.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene115.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene118.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene118.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene136.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene136.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene138.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene138.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene139.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene139.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene141.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene141.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene142.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene142.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene146.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene146.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene149.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene149.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene15.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene15.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene151.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene151.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene153.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene153.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene154.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene154.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene156.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene156.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene157.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene157.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene158.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene158.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene160.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene160.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene163.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene163.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene164.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene164.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene17.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene17.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene172.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene172.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene176.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene176.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene182.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene182.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene184.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene184.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene28.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene30.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene30.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene40.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene40.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene46.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene46.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene59.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene59.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene61.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene61.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene73.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Cw15K8_z-b4/video_Cw15K8_z-b4_scene73.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Dg4lYZGP2TE/video_Dg4lYZGP2TE_scene51.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Dg4lYZGP2TE/video_Dg4lYZGP2TE_scene51.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HGdr4GufN2g/video_HGdr4GufN2g_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_HGdr4GufN2g/video_HGdr4GufN2g_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene28.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene39.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene39.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene41.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene41.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene43.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene43.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene45.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene45.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene47.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene47.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene49.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_HRTNtGP_EMU/video_HRTNtGP_EMU_scene49.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_HULzJ66fScc/video_HULzJ66fScc_scene185.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_HULzJ66fScc/video_HULzJ66fScc_scene185.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_JuhDpZ9uQY4/video_JuhDpZ9uQY4_scene221.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_JuhDpZ9uQY4/video_JuhDpZ9uQY4_scene221.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_KD3ARvRnRgc/video_KD3ARvRnRgc_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_KD3ARvRnRgc/video_KD3ARvRnRgc_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_KNAWp2S3w94/video_KNAWp2S3w94_scene8.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_KNAWp2S3w94/video_KNAWp2S3w94_scene8.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_KTBubB2uTYo/video_KTBubB2uTYo_scene67.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_KTBubB2uTYo/video_KTBubB2uTYo_scene67.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene22.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene22.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene25.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene25.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene28.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene30.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene30.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene32.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene32.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene39.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_L9wnhZZZHC4/video_L9wnhZZZHC4_scene39.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_LXsjRanTp4U/video_LXsjRanTp4U_scene44.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_LXsjRanTp4U/video_LXsjRanTp4U_scene44.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_LXsjRanTp4U/video_LXsjRanTp4U_scene89.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_LXsjRanTp4U/video_LXsjRanTp4U_scene89.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_M69NaqGLfwI/video_M69NaqGLfwI_scene56.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_M69NaqGLfwI/video_M69NaqGLfwI_scene56.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Mrn0P5wGKV4/video_Mrn0P5wGKV4_scene39.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Mrn0P5wGKV4/video_Mrn0P5wGKV4_scene39.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene351.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_NClK48lMuAk/video_NClK48lMuAk_scene351.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Ogild8PjK6c/video_Ogild8PjK6c_scene79.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ogild8PjK6c/video_Ogild8PjK6c_scene79.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Pm0fatRmdsE/video_Pm0fatRmdsE_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Pm0fatRmdsE/video_Pm0fatRmdsE_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_QM0Df07thzw/video_QM0Df07thzw_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_QM0Df07thzw/video_QM0Df07thzw_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_QW3KRaz4aI4/video_QW3KRaz4aI4_scene214.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_QW3KRaz4aI4/video_QW3KRaz4aI4_scene214.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Qi5mKV40Kmw/video_Qi5mKV40Kmw_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Qi5mKV40Kmw/video_Qi5mKV40Kmw_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Ri8XQ1tkPu0/video_Ri8XQ1tkPu0_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Ri8XQ1tkPu0/video_Ri8XQ1tkPu0_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_RpH712Iir_4/video_RpH712Iir_4_scene2.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_RpH712Iir_4/video_RpH712Iir_4_scene2.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_SAuVqhWVsnA/video_SAuVqhWVsnA_scene21.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_SAuVqhWVsnA/video_SAuVqhWVsnA_scene21.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_UY17uW7Kmqc/video_UY17uW7Kmqc_scene23.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_UY17uW7Kmqc/video_UY17uW7Kmqc_scene23.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_W1nPY85dwv0/video_W1nPY85dwv0_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_W1nPY85dwv0/video_W1nPY85dwv0_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene22.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene22.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene23.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene23.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene26.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene26.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene29.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene29.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene32.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene32.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene35.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene35.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene38.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene38.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene41.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene41.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene46.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene46.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene49.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene49.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene52.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene52.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene55.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene55.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene58.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene58.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene61.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene61.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene64.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_WLQ6HyFbfKU/video_WLQ6HyFbfKU_scene64.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_Y6BMDNtNiQk/video_Y6BMDNtNiQk_scene2.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_Y6BMDNtNiQk/video_Y6BMDNtNiQk_scene2.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_YAVUS-QUe_c/video_YAVUS-QUe_c_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_YAVUS-QUe_c/video_YAVUS-QUe_c_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_YJXUOJKtn8o/video_YJXUOJKtn8o_scene147.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_YJXUOJKtn8o/video_YJXUOJKtn8o_scene147.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ZVWg18AXXuE/video_ZVWg18AXXuE_scene9.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ZVWg18AXXuE/video_ZVWg18AXXuE_scene9.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_aMTN_-_0aFU/video_aMTN_-_0aFU_scene159.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_aMTN_-_0aFU/video_aMTN_-_0aFU_scene159.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene15.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene15.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene28.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene30.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_aRBzYEn7dhM/video_aRBzYEn7dhM_scene30.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene14.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene14.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene16.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene16.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene4.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene4.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene8.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_bMo2Rg_wNTQ/video_bMo2Rg_wNTQ_scene8.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene31.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene31.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene35.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene35.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene47.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene47.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene58.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene58.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene73.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene73.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene75.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene75.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene85.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_bZYOfvuSK3c/video_bZYOfvuSK3c_scene85.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene153.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene153.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene266.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene266.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene272.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene272.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene276.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene276.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene72.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ess1HfZzxss/video_ess1HfZzxss_scene72.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ft4-dwaD3Lg/video_ft4-dwaD3Lg_scene134.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ft4-dwaD3Lg/video_ft4-dwaD3Lg_scene134.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_hblks-lQhVo/video_hblks-lQhVo_scene66.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_hblks-lQhVo/video_hblks-lQhVo_scene66.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_hjer379ONJo/video_hjer379ONJo_scene81.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_hjer379ONJo/video_hjer379ONJo_scene81.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene43.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene43.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene46.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene46.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene53.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene53.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene58.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene58.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene61.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_iIrr5afHnlo/video_iIrr5afHnlo_scene61.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene22.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene22.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene24.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene24.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene28.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene30.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene30.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene32.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene32.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene34.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene34.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene37.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene37.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene39.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene39.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene41.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene41.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene43.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene43.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene45.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene45.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene47.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene47.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene49.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene49.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene51.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_jPIzJyeuLy8/video_jPIzJyeuLy8_scene51.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ji8kKMSLEQo/video_ji8kKMSLEQo_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ji8kKMSLEQo/video_ji8kKMSLEQo_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_kYfNvmF0Bqw/video_kYfNvmF0Bqw_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_kYfNvmF0Bqw/video_kYfNvmF0Bqw_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_kYrdMkhhDWY/video_kYrdMkhhDWY_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_kYrdMkhhDWY/video_kYrdMkhhDWY_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene20.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene20.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene22.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene22.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene26.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene26.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene30.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene30.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene32.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene32.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene37.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene37.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene39.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ljDoYVweWkE/video_ljDoYVweWkE_scene39.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_mhEIWzD-pmU/video_mhEIWzD-pmU_scene106.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_mhEIWzD-pmU/video_mhEIWzD-pmU_scene106.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_mhEIWzD-pmU/video_mhEIWzD-pmU_scene12.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_mhEIWzD-pmU/video_mhEIWzD-pmU_scene12.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_mhEIWzD-pmU/video_mhEIWzD-pmU_scene73.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_mhEIWzD-pmU/video_mhEIWzD-pmU_scene73.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_nwOGZYHQiss/video_nwOGZYHQiss_scene16.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_nwOGZYHQiss/video_nwOGZYHQiss_scene16.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_o6OXNpTMVCg/video_o6OXNpTMVCg_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_o6OXNpTMVCg/video_o6OXNpTMVCg_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_o6OXNpTMVCg/video_o6OXNpTMVCg_scene67.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_o6OXNpTMVCg/video_o6OXNpTMVCg_scene67.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_ooGCQ0-KurY/video_ooGCQ0-KurY_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ooGCQ0-KurY/video_ooGCQ0-KurY_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene23.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene23.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene25.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene25.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene27.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene27.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene29.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene29.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene31.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene31.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene33.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene33.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene36.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene36.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene38.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene38.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene40.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene40.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene42.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene42.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene44.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene44.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene46.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene46.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene48.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_owlHiqL3nAI/video_owlHiqL3nAI_scene48.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene10.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene10.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene101.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene101.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene103.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene103.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene105.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene105.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene107.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene107.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene109.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene109.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene126.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene126.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene128.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene128.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene136.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene136.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene138.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene138.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene14.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene14.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene167.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene167.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene168.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene168.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene171.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene171.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene174.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene174.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene177.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene177.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene180.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene180.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene183.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene183.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene186.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene186.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene191.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene191.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene194.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene194.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene197.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene197.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene200.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene200.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene203.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene203.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene206.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene206.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene209.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene209.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene228.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene228.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene234.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene234.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene236.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene236.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene238.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene238.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene240.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene240.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene244.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene244.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene246.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene246.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene248.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene248.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene250.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene250.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene252.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene252.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene254.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene254.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene256.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene256.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene27.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene27.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene278.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene278.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene282.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene282.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene284.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene284.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene288.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene288.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene29.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene29.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene290.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene290.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene292.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene292.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene330.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene330.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene341.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene341.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene343.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene343.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene345.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene345.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene347.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene347.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene349.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene349.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene351.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene351.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene393.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene393.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene4.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene4.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene400.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene400.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene405.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene405.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene408.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene408.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene86.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene86.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene88.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene88.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene90.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene90.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene92.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene92.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene94.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene94.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene97.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene97.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene99.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p85CGgGP3ps/video_p85CGgGP3ps_scene99.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_p_95KCYzxi8/video_p_95KCYzxi8_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_p_95KCYzxi8/video_p_95KCYzxi8_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_rJKxgyX8NHw/video_rJKxgyX8NHw_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_rJKxgyX8NHw/video_rJKxgyX8NHw_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_rOWufffoVyQ/video_rOWufffoVyQ_scene3.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_rOWufffoVyQ/video_rOWufffoVyQ_scene3.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene100.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene100.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene22.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene22.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene26.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene26.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene28.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene28.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene53.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene53.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene60.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene60.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene77.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene77.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene80.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene80.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene83.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene83.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene94.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene94.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene97.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_sdri66xikQw/video_sdri66xikQw_scene97.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_tcIuAJ-jaSg/video_tcIuAJ-jaSg_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_tcIuAJ-jaSg/video_tcIuAJ-jaSg_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_uiNB-6SuqVA/video_uiNB-6SuqVA_scene60.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_uiNB-6SuqVA/video_uiNB-6SuqVA_scene60.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_wB8mr4iViy0/video_wB8mr4iViy0_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_wB8mr4iViy0/video_wB8mr4iViy0_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_wB8mr4iViy0/video_wB8mr4iViy0_scene34.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_wB8mr4iViy0/video_wB8mr4iViy0_scene34.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_wB8mr4iViy0/video_wB8mr4iViy0_scene35.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_wB8mr4iViy0/video_wB8mr4iViy0_scene35.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_wlDITPrP8Nw/video_wlDITPrP8Nw_scene1.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_wlDITPrP8Nw/video_wlDITPrP8Nw_scene1.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_wlDITPrP8Nw/video_wlDITPrP8Nw_scene116.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_wlDITPrP8Nw/video_wlDITPrP8Nw_scene116.mp4
+SILENT (-91.0 dB): /Volumes/T7/TalkVid/previous_av1/_xMaSXffJLMw/video_xMaSXffJLMw_scene2.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_xMaSXffJLMw/video_xMaSXffJLMw_scene2.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/18001_20000_av1/9051__Dfg5i26hHk/video9051__Dfg5i26hHk_scene49.m4a
+  paired mp4      : /Volumes/T7/TalkVid/18001_20000_av1/9051__Dfg5i26hHk/video9051__Dfg5i26hHk_scene49.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_-S69LaNcrZA/video_-S69LaNcrZA_scene168.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_-S69LaNcrZA/video_-S69LaNcrZA_scene168.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_EZdGmiPVvfM/video_EZdGmiPVvfM_scene27.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_EZdGmiPVvfM/video_EZdGmiPVvfM_scene27.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_GKHi60fOulI/video_GKHi60fOulI_scene109.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_GKHi60fOulI/video_GKHi60fOulI_scene109.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_MaO1uCd-gLY/video_MaO1uCd-gLY_scene142.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_MaO1uCd-gLY/video_MaO1uCd-gLY_scene142.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_RRqCtqZO27w/video_RRqCtqZO27w_scene28.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_RRqCtqZO27w/video_RRqCtqZO27w_scene28.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_SkxppG-umTI/video_SkxppG-umTI_scene324.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_SkxppG-umTI/video_SkxppG-umTI_scene324.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_YK3fvLH70U0/video_YK3fvLH70U0_scene2.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_YK3fvLH70U0/video_YK3fvLH70U0_scene2.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_ZCRR2QX0mtw/video_ZCRR2QX0mtw_scene97.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_ZCRR2QX0mtw/video_ZCRR2QX0mtw_scene97.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_a4jpQ1dys-Q/video_a4jpQ1dys-Q_scene59.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_a4jpQ1dys-Q/video_a4jpQ1dys-Q_scene59.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene118.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene118.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene131.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene131.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene138.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene138.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene306.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene306.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene325.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene325.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene335.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene335.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene352.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene352.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene367.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene367.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene483.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene483.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene522.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene522.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene606.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_b5FtjD2I8es/video_b5FtjD2I8es_scene606.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene17.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene17.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene18.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene18.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene30.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene30.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene32.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene32.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene33.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene33.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene35.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene35.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene38.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene38.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene43.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene43.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene44.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene44.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene45.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene45.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene46.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene46.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene49.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene49.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene50.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene50.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene52.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene52.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene56.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_l-XUP4Nyg-w/video_l-XUP4Nyg-w_scene56.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_mCVIpU2_aWA/video_mCVIpU2_aWA_scene15.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_mCVIpU2_aWA/video_mCVIpU2_aWA_scene15.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_mCVIpU2_aWA/video_mCVIpU2_aWA_scene25.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_mCVIpU2_aWA/video_mCVIpU2_aWA_scene25.mp4
+SILENT (-999 dB): /Volumes/T7/TalkVid/previous_av1/_mCVIpU2_aWA/video_mCVIpU2_aWA_scene46.m4a
+  paired mp4      : /Volumes/T7/TalkVid/previous_av1/_mCVIpU2_aWA/video_mCVIpU2_aWA_scene46.mp4
+
+=== SUMMARY ===
+TalkVid .m4a scanned      : 210939
+TalkVid_8k_clips scanned  : 4896
+Total scanned             : 215835
+Silent found              : 451
+Mode                      : DRY RUN — no files deleted
+Finished: Thu Oct  8 04:44:31 PDT 2026
