@@ -1,12 +1,12 @@
 #!/bin/bash
 #SBATCH --job-name=train-g1-2gpu
-#SBATCH --partition=rtx-batch
+#SBATCH --partition=b200-batch
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
 #SBATCH --gpus=2
 #SBATCH --cpus-per-task=16
 #SBATCH --mem=256G
-#SBATCH --time=04:00:00
+#SBATCH --time=08:00:00
 #SBATCH --signal=B:USR1@180
 #SBATCH --account=p2026_0014_neu
 #SBATCH --output=/scratch/li_qiany_neu/hallo3_logs/train_g1_%j.log
@@ -19,7 +19,7 @@
 
 REPO_DIR="${HOME}/hallo3"
 THIS_SCRIPT="${REPO_DIR}/slurm/run_train_g1.sh"
-SAVE_ROOT="/scratch/li_qiany_neu/train_output_g1"
+SAVE_ROOT="/scratch/li_qiany_neu/train_output_g1_regfit"
 PRETRAINED="/scratch/li_qiany_neu/pretrained_models/hallo3"
 LOG_DIR="/scratch/li_qiany_neu/hallo3_logs"
 TRAIN_ITERS=7000
@@ -128,12 +128,13 @@ export MKL_NUM_THREADS=1
 export TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD=1
 unset HALLO3_AUDIO_DEBUG
 
-# wandb: WANDB=1 sbatch slurm/run_train_g1.sh
-WANDB_ARGS=""
-if [ "${WANDB:-0}" = "1" ]; then
-    WANDB_ARGS="--wandb"
-    export WANDB_DIR="${LOG_DIR}"
-    export PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python
+# wandb: 默认开启，NO_WANDB=1 sbatch slurm/run_train_g1.sh 可关闭
+WANDB_ARGS="--wandb"
+export WANDB_DIR="${LOG_DIR}"
+if [ "${NO_WANDB:-0}" = "1" ]; then
+    WANDB_ARGS=""
+    echo "wandb: 已关闭"
+else
     echo "wandb: 开启 (WANDB_MODE=${WANDB_MODE:-online}, WANDB_DIR=${WANDB_DIR})"
 fi
 
