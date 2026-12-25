@@ -1,20 +1,20 @@
 #!/bin/bash
-#SBATCH --job-name=train-g1-2gpu
-#SBATCH --partition=b200-batch
+#SBATCH --job-name=train-g1-1gpu
+#SBATCH --partition=rtx-batch
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
-#SBATCH --gpus=2
-#SBATCH --cpus-per-task=16
-#SBATCH --mem=256G
-#SBATCH --time=08:00:00
+#SBATCH --gpus=1
+#SBATCH --cpus-per-task=8
+#SBATCH --mem=128G
+#SBATCH --time=24:00:00
 #SBATCH --signal=B:USR1@180
 #SBATCH --account=p2026_0014_neu
 #SBATCH --output=/scratch/li_qiany_neu/hallo3_logs/train_g1_%j.log
 #
-# G1: Omnilingual wav2vec2 + adapter (2×GPU, 7000 steps)
-#   2700 clips / 2 GPU = 1350 steps/epoch
-#   ~5.2 epochs ≈ 7000 steps ≈ ~9h @ ~9s/step
-#   超时前 3 分钟自动 sbatch 下一轮
+# G1: Omnilingual wav2vec2 + adapter (1×RTX GPU, 7000 steps)
+#   2700 clips / 1 GPU = 2700 steps/epoch
+#   ~2.6 epochs ≈ 7000 steps ≈ ~17.5h @ ~9s/step
+#   支持续训：超时后自动重提交，RESUME_OPTIM=1 恢复 Adam optimizer 状态
 # 提交: sbatch slurm/run_train_g1.sh
 
 REPO_DIR="${HOME}/hallo3"
@@ -23,16 +23,14 @@ SAVE_ROOT="/scratch/li_qiany_neu/train_output_g1_regfit"
 PRETRAINED="/scratch/li_qiany_neu/pretrained_models/hallo3"
 LOG_DIR="/scratch/li_qiany_neu/hallo3_logs"
 TRAIN_ITERS=7000
-JOB_NAME="train-g1-2gpu"
+JOB_NAME="train-g1-1gpu"
 
 mkdir -p "$LOG_DIR" "$SAVE_ROOT"
 
-# ---- 超时前自动重提交（USR1，不杀当前训练）----
+# ---- 超时前自动重提交 ----
 RESUBMITTED=0
 safe_resubmit() {
-    if [ "$RESUBMITTED" = "1" ]; then
-        return
-    fi
+    if [ "$RESUBMITTED" = "1" ]; then return; fi
     if [ "${NO_RESUBMIT:-0}" = "1" ]; then
         echo "[resubmit] NO_RESUBMIT=1，跳过"
         return
@@ -47,39 +45,32 @@ safe_resubmit() {
     sbatch --dependency=afterany:${SLURM_JOB_ID} "$THIS_SCRIPT"
     RESUBMITTED=1
 }
+trap 'echo "USR1: 距超时约 3 分钟，排队下一轮 $(date)"; safe_resubmit' USR1
 
-on_time_warning() {
-    echo "=========================================="
-    echo " USR1: 距超时约 3 分钟，排队下一轮  $(date)"
-    echo "=========================================="
-    safe_resubmit
-}
-trap on_time_warning USR1
-
-# ---- 汇总 checkpoint 进度 ----
-scan_ckpts() {
-    TOTAL_DONE=0
+# ---- 找最新 checkpoint ----
+find_latest_ckpt() {
     LOAD_DIR=""
+    LATEST_ITER=0
     local f iter m newest=0
     while IFS= read -r f; do
         [ -f "$f" ] || continue
         iter=$(tr -d '[:space:]' < "$f")
         [[ "$iter" =~ ^[0-9]+$ ]] || continue
         [ "$iter" -gt 0 ] || continue
-        TOTAL_DONE=$((TOTAL_DONE + iter))
         m=$(stat -c %Y "$f" 2>/dev/null || stat -f %m "$f")
         if [ "$m" -ge "$newest" ]; then
             newest=$m
             LOAD_DIR=$(dirname "$f")
+            LATEST_ITER=$iter
         fi
     done < <(find "$SAVE_ROOT" -name latest -type f 2>/dev/null)
 }
 
-scan_ckpts
-REMAINING=$((TRAIN_ITERS - TOTAL_DONE))
+find_latest_ckpt
+REMAINING=$((TRAIN_ITERS - LATEST_ITER))
 
 if [ "$REMAINING" -le 0 ]; then
-    echo "训练已完成: 累计 ${TOTAL_DONE}/${TRAIN_ITERS}"
+    echo "训练已完成: ${LATEST_ITER}/${TRAIN_ITERS}"
     exit 0
 fi
 
@@ -90,31 +81,30 @@ source activate hallo3
 cd "${REPO_DIR}/hallo3"
 ln -sf /scratch/li_qiany_neu/pretrained_models pretrained_models
 
-OVERLAY="${LOG_DIR}/sft_g1_overlay_${SLURM_JOB_ID}.yaml"
 BASE_YAMLS="../configs/cogvideox_5b_i2v_s2.yaml ../configs/sft_g1_train.yaml"
-if [ -n "$LOAD_DIR" ]; then
-    echo "续训: load=${LOAD_DIR}  累计 ${TOTAL_DONE}/${TRAIN_ITERS}，本轮目标 ${REMAINING} 步"
+OVERLAY="${LOG_DIR}/sft_g1_overlay_${SLURM_JOB_ID}.yaml"
+EXTRA_ENV=""
+
+if [ -n "$LOAD_DIR" ] && [ "$LATEST_ITER" -gt 0 ]; then
+    echo "续训: load=${LOAD_DIR}  已完成 ${LATEST_ITER}/${TRAIN_ITERS}，本轮 ${REMAINING} 步"
     cat > "$OVERLAY" << EOF
 args:
   load: ${LOAD_DIR}
   train_iters: ${REMAINING}
 EOF
     BASE_YAMLS="${BASE_YAMLS} ${OVERLAY}"
+    # 续训时恢复 optimizer 状态，避免 Adam 冷启动
+    EXTRA_ENV="RESUME_OPTIM=1"
 else
-    echo "从头训练: load=${PRETRAINED}，本轮目标 ${REMAINING} 步"
+    echo "从头训练: load=${PRETRAINED}，目标 ${TRAIN_ITERS} 步"
 fi
 
-NGPUS=$(nvidia-smi -L | wc -l)
-if [ "$NGPUS" -ne 2 ]; then
-    echo "期望本节点 2 张 GPU，实际 ${NGPUS}（节点: ${SLURM_JOB_NODELIST}），退出"
-    exit 2
-fi
 echo "=========================================="
-echo " G1: Omnilingual + Adapter Training (2x GPU, 7000 steps)"
+echo " G1: Omnilingual + Adapter Training (1x RTX GPU)"
 echo " Start: $(date)"
 echo " Node:  $(hostname)"
-echo " GPUs:  $NGPUS"
-echo " Iters: 累计 ${TOTAL_DONE}/${TRAIN_ITERS}，本轮 ${REMAINING}"
+echo " GPUs:  1"
+echo " Iters: ${LATEST_ITER}/${TRAIN_ITERS}，本轮 ${REMAINING}"
 echo " Save:  ${SAVE_ROOT}"
 echo "=========================================="
 nvidia-smi --query-gpu=index,name,memory.total --format=csv,noheader
@@ -140,10 +130,11 @@ fi
 
 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
 TORCH_DISABLE_ADDR2LINE=1 \
-torchrun --standalone --nproc_per_node=$NGPUS \
+${EXTRA_ENV} \
+torchrun --standalone --nproc_per_node=1 \
     train_video.py \
     --base $BASE_YAMLS \
-    --seed $RANDOM \
+    --seed 42 \
     $WANDB_ARGS &
 TRAIN_PID=$!
 
@@ -163,12 +154,12 @@ echo " Exit code: $TRAIN_EXIT"
 echo " End: $(date)"
 echo "=========================================="
 
-scan_ckpts
+find_latest_ckpt
 echo "Checkpoints: ${SAVE_ROOT}"
-echo "最新目录: ${LOAD_DIR}  累计 ${TOTAL_DONE}/${TRAIN_ITERS}"
+echo "最新: ${LOAD_DIR}  ${LATEST_ITER}/${TRAIN_ITERS}"
 ls -lh "$SAVE_ROOT" 2>/dev/null || true
 
-if [ "$TOTAL_DONE" -ge "$TRAIN_ITERS" ]; then
+if [ "$LATEST_ITER" -ge "$TRAIN_ITERS" ]; then
     echo "7000 steps 完成，不再重提交"
     exit 0
 fi

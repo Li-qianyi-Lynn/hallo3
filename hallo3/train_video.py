@@ -92,6 +92,70 @@ sat_model_io.load_checkpoint = _patched_load_checkpoint
 import sat.training.deepspeed_training as _ds_training
 _ds_training.load_checkpoint = _patched_load_checkpoint
 
+# ---------------------------------------------------------------------------
+# Monkey-patch save_checkpoint: use DeepSpeed engine.save_checkpoint() so that
+# optimizer state (Adam m/v) + lr_scheduler state are persisted alongside model
+# weights.  Without this, every sbatch resume cold-starts Adam → loss spikes.
+# ---------------------------------------------------------------------------
+import sat.training.model_io as _sat_mio
+
+_orig_save_ds_no_optim = _sat_mio.save_ds_checkpoint_no_optim
+
+def _save_ds_with_optim(model, save_dir, tag=None, client_state={}, save_latest=True):
+    """Save checkpoint WITH optimizer state via DeepSpeed engine API."""
+    os.makedirs(save_dir, exist_ok=True)
+    tag = str(tag)
+    # engine.save_checkpoint saves: model weights + ZeRO optimizer shards +
+    # lr_scheduler + client_state (iteration, rng, etc.)
+    model.save_checkpoint(save_dir, tag=tag, client_state=client_state)
+    if save_latest:
+        with open(os.path.join(save_dir, 'latest'), 'w') as fd:
+            fd.write(tag)
+    print(f"[save_checkpoint] Saved WITH optimizer state: {save_dir}/{tag}")
+    return True
+
+_sat_mio.save_ds_checkpoint_no_optim = _save_ds_with_optim
+_ds_training.save_ds_checkpoint_no_optim = _save_ds_with_optim
+
+# ---------------------------------------------------------------------------
+# Patch load_checkpoint to restore optimizer state from DeepSpeed checkpoint
+# when RESUME_OPTIM=1 is set.  This makes sbatch续训 safe (no Adam cold-start).
+#
+# Usage:  RESUME_OPTIM=1 torchrun ... train_video.py ...
+#   - Only set this when resuming a CONTINUED run (same experiment, same GPU count)
+#   - Do NOT set when starting a fresh finetune from pretrained checkpoint
+# ---------------------------------------------------------------------------
+_prev_patched_load = _patched_load_checkpoint
+
+def _patched_load_with_optim(model, args, *a, **kw):
+    """Load model weights (via existing patch), then optionally restore optimizer."""
+    result = _prev_patched_load(model, args, *a, **kw)
+
+    if os.environ.get("RESUME_OPTIM", "0") == "1" and hasattr(args, "load") and args.load:
+        # Find the iteration tag from the 'latest' file
+        latest_file = os.path.join(args.load, "latest")
+        if os.path.exists(latest_file):
+            tag = open(latest_file).read().strip()
+            try:
+                _, client_state = model.load_checkpoint(
+                    args.load, tag=tag,
+                    load_optimizer_states=True,
+                    load_lr_scheduler_states=True,
+                )
+                restored_iter = client_state.get("iteration", 0) if client_state else 0
+                print(f"[load_checkpoint] Restored optimizer state from {args.load}/{tag}, iteration={restored_iter}")
+                # Override the iteration so LR scheduler continues from correct step
+                if restored_iter > 0:
+                    result = restored_iter
+            except Exception as e:
+                print(f"[load_checkpoint] WARNING: Failed to restore optimizer state: {e}")
+                print(f"[load_checkpoint] Continuing with fresh optimizer (Adam cold-start)")
+
+    return result
+
+sat_model_io.load_checkpoint = _patched_load_with_optim
+_ds_training.load_checkpoint = _patched_load_with_optim
+
 from sgm.util import get_obj_from_str, isheatmap   # 工具函数：按字符串找类、判断是否热图
 from diffusion_video import SATVideoDiffusionEngine # 模型类（扩散模型主体）
 from arguments import get_args   # 解析命令行 + yaml 里的所有参数
