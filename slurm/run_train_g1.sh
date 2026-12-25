@@ -116,6 +116,11 @@ export MKL_NUM_THREADS=1
 export TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD=1
 unset HALLO3_AUDIO_DEBUG
 
+# Adapter-only training: freeze all non-adapter params, 10x lr for adapter
+# base lr=1e-5 × 10 = effective adapter lr=1e-4
+export ADAPTER_ONLY=1
+export ADAPTER_LR_SCALE=10
+
 # wandb: 默认开启，NO_WANDB=1 sbatch slurm/run_train_g1.sh 可关闭
 WANDB_ARGS="--wandb"
 export WANDB_DIR="${LOG_DIR}"

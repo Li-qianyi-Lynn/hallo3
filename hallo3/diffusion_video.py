@@ -133,7 +133,7 @@ class SATVideoDiffusionEngine(nn.Module):
                     if name in n and prefix in n:
                         flag = False
                         break
-                
+
             for prefix in self.not_trainable_prefixes:
                 if prefix in n:
                     flag = True
@@ -146,6 +146,20 @@ class SATVideoDiffusionEngine(nn.Module):
                 p.requires_grad_(True)
                 total_trainable += p.numel()
                 assert p.requires_grad
+
+        # ADAPTER_ONLY=1: freeze all non-adapter trainable params,
+        # and optionally set lr_scale on adapter params
+        if os.environ.get("ADAPTER_ONLY", "0") == "1":
+            adapter_lr_scale = float(os.environ.get("ADAPTER_LR_SCALE", "1.0"))
+            frozen_count = 0
+            for n, p in self.named_parameters():
+                if p.requires_grad and 'adapter' not in n:
+                    p.requires_grad_(False)
+                    frozen_count += p.numel()
+                    total_trainable -= p.numel()
+                elif p.requires_grad and 'adapter' in n and adapter_lr_scale != 1.0:
+                    p.lr_scale = adapter_lr_scale
+            print_rank0(f"***** ADAPTER_ONLY: froze {frozen_count} non-adapter params, adapter lr_scale={adapter_lr_scale} *****")
 
         print_rank0("***** Total trainable parameters: " + str(total_trainable) + " *****")
     
