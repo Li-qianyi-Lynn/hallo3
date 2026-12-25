@@ -19,7 +19,7 @@
 
 REPO_DIR="${HOME}/hallo3"
 THIS_SCRIPT="${REPO_DIR}/slurm/run_train_g1.sh"
-SAVE_ROOT="/scratch/li_qiany_neu/train_output_g1_regfit"
+SAVE_ROOT="/scratch/li_qiany_neu/train_output_g1_v2"
 PRETRAINED="/scratch/li_qiany_neu/pretrained_models/hallo3"
 LOG_DIR="/scratch/li_qiany_neu/hallo3_logs"
 TRAIN_ITERS=7000
@@ -83,8 +83,6 @@ ln -sf /scratch/li_qiany_neu/pretrained_models pretrained_models
 
 BASE_YAMLS="../configs/cogvideox_5b_i2v_s2.yaml ../configs/sft_g1_train.yaml"
 OVERLAY="${LOG_DIR}/sft_g1_overlay_${SLURM_JOB_ID}.yaml"
-EXTRA_ENV=""
-
 if [ -n "$LOAD_DIR" ] && [ "$LATEST_ITER" -gt 0 ]; then
     echo "续训: load=${LOAD_DIR}  已完成 ${LATEST_ITER}/${TRAIN_ITERS}，本轮 ${REMAINING} 步"
     cat > "$OVERLAY" << EOF
@@ -94,7 +92,7 @@ args:
 EOF
     BASE_YAMLS="${BASE_YAMLS} ${OVERLAY}"
     # 续训时恢复 optimizer 状态，避免 Adam 冷启动
-    EXTRA_ENV="RESUME_OPTIM=1"
+    export RESUME_OPTIM=1
 else
     echo "从头训练: load=${PRETRAINED}，目标 ${TRAIN_ITERS} 步"
 fi
@@ -130,7 +128,6 @@ fi
 
 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True \
 TORCH_DISABLE_ADDR2LINE=1 \
-${EXTRA_ENV} \
 torchrun --standalone --nproc_per_node=1 \
     train_video.py \
     --base $BASE_YAMLS \
