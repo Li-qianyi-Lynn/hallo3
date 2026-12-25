@@ -19,7 +19,7 @@
 
 REPO_DIR="${HOME}/hallo3"
 THIS_SCRIPT="${REPO_DIR}/slurm/run_train_g1.sh"
-SAVE_ROOT="/scratch/li_qiany_neu/train_output_g1_v2"
+SAVE_ROOT="/scratch/li_qiany_neu/train_output_g1_v3"
 PRETRAINED="/scratch/li_qiany_neu/pretrained_models/hallo3"
 LOG_DIR="/scratch/li_qiany_neu/hallo3_logs"
 TRAIN_ITERS=7000
